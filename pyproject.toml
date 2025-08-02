@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "pubmed-papers"
+version = "0.1.0"
+description = "Fetch PubMed papers with non-academic authors"
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+requests = "^2.31"
+pandas = "^2.0"
+typer = "^0.9"
+
+[tool.poetry.scripts]
+get-papers-list = "pubmed_papers.cli:get_papers_list"
